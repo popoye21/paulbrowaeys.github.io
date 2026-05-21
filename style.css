@@ -1,0 +1,56 @@
+#board { /* zone du plateau */
+    display: grid; /* Utilise un système de grille */
+    grid-template-columns: repeat(7, 50px); /* Crée 7 colonnes de 50px  */
+    grid-template-rows: repeat(6, 50px); /* Crée 6 lignes de 50px  */
+    gap: 5px; /* Espace entre chaque case de 5px */
+    background-color: navy; /* Couleur du fond */
+    padding: 10px; /* Espace à l’intérieur du plateau */
+    width: fit-content; /* La largeur s’adapte au contenu */
+}
+
+.cell { /* Sélectionne chaque case du jeu */
+    width: 50px; /* Largeur de la case */
+    height: 50px; /* Hauteur de la case */
+    background-color: white; /* Couleur de base (vide) */
+    border-radius: 50%; /* Rend la case ronde (comme un jeton) */
+    cursor: pointer; /* Change le curseur en main quand on passe dessus */
+}
+
+.red { background-color: #FC0000; } /* Donne une couleur rouge aux jetons */
+.yellow { background-color: #FCBD00; } /* Donne une couleur jaune aux jetons */
+
+#resetBtn { /* Style du bouton recommencer */
+    margin: 20px; /* Espace autour */
+    padding: 10px 20px; /* Espace intérieur du bouton */
+    font-size: 16px; /* Taille du texte */
+    cursor: pointer; /* Curseur en main */
+    background-color: white; /* Couleur de fond */
+    color: white; /* Couleur du texte */
+    border: none; /* Enlève la bordure */
+    border-radius: 5px; /* Arrondit les coins */
+}
+
+#status { /* Style du texte qui indique le tour */
+    text-align: center; /* Centre le texte */
+    font-family: Arial; /* choix de police: Police Arial */
+}
+
+.status-red { /* Style quand c’est le tour du joueur rouge */
+    color: #FC0000; /* Texte en rouge */
+}
+
+.status-yellow { /* Style quand c’est le tour du joueur jaune */
+    color: #FCBD00; /* Texte en jaune */
+}
+
+button { /* Style général de tous les boutons */
+    display: block; /* Met le bouton sur une ligne */
+    margin: 10px auto; /* Centre le bouton horizontalement */
+    padding: 8px 15px; /* Espace intérieur */
+    font-size: 16px; /* Taille du texte */
+    cursor: pointer; /* Curseur en main */
+}
+
+body { /* Style de toute la page */
+    background-color: white; /* Fond blanc */
+}

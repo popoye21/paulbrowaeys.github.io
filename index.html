@@ -1,0 +1,54 @@
+<!DOCTYPE html> <!-- Indique que c'est un document HTML -->
+<html lang="fr"> <!-- dis que la page sera en francais -->
+<head> <!-- début de la partie head -->
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"> <!-- relie un fichier css externe a la page html -->
+    <style> 
+        body { text-align: center; font-family: sans-serif; } 
+        #rules { max-width: 600px; margin: 20px auto; text-align: left; } 
+        #board { margin: 20px auto; } 
+        
+        #status { 
+            font-size: 22px; 
+            margin-top: 20px; 
+        }
+
+        button { 
+            margin: 10px; 
+            padding: 8px 15px; 
+            font-size: 16px; 
+            cursor: pointer; 
+        }
+    </style> 
+</head> <!-- Fin de la partie head -->
+<body> <!-- Début du corps de la page -->
+
+    <h1>Puissance 4</h1> <!-- Titre principal -->
+
+    <div id="rules"> <!-- Bloc contenant les règles du jeu -->
+        <h2>Les règles du jeu</h2> <!-- titre secondaire -->
+        <p><strong>L'objectif :</strong> Le but est d'être le premier joueur à aligner 4 jetons de sa couleur (horizontalement, verticalement ou en diagonale).</p> <!-- Explication de l'objectif -->
+        
+        <h3>Le déroulement :</h3> <!-- Sous-titre pour les étapes -->
+        <ul> <!-- Liste à puces -->
+            <li><strong>Le plateau :</strong> Il est composé d'une grille verticale de 7 colonnes et 6 rangées.</li> <!-- Description du plateau -->
+            <li><strong>Les joueurs :</strong> Il y a deux joueurs, chacun possédant une couleur de jetons (rouge et jaune)</li> <!-- Description des joueurs -->
+            <li><strong>Le tour par tour :</strong> Le premier joueur a jouer est le joueur ROUGE, a tour de rôle, chaque joueur choisit une colonne, clique sur la colonne ou il veut mettre son jeton.</li> <!-- Explication des tours -->
+            <li><strong>Gravité :</strong> Le jeton tombe toujours en bas de la colonne.</li> <!-- Explication de la gravité -->
+        </ul> <!-- Fin de la liste -->
+        
+        <h3>Fin de la partie :</h3> <!-- Sous-titre -->
+        <p><strong>Victoire :</strong> 4 jetons alignés.</p> <!-- Condition de victoire -->
+        <p><strong>Match nul :</strong> grille remplie sans gagnant.</p> <!-- Condition de match nul -->
+    </div> <!-- Fin du bloc des règles -->
+
+    <h2 id="status">Tour : ROUGE</h2> <!-- Texte qui affiche le joueur actuel -->
+
+    <button onclick="resetGame()">Recommencer la partie</button> <!-- Bouton qui relance le jeu -->
+
+    <div id="board"></div> <!-- Zone où le plateau sera créé en JavaScript -->
+
+    <script src="script.js"></script> <!-- Lien vers le fichier JavaScript qui gère le jeu -->
+
+</body> <!-- Fin du corps de la page -->
+</html> <!-- Fin du document HTML -->
